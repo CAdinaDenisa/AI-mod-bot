@@ -1,32 +1,26 @@
-🛡️ Discord Toxicity Detection Bot
+# 🛡️ AI Moderation Bot
 
-A Discord bot that automatically detects toxic messages and generates context-aware responses based on the type of toxicity (e.g., racism, insults, harassment, etc.). The goal is to keep conversations healthy without being overly aggressive or generic.
+A Discord bot that detects toxic messages and responds automatically based on toxicity type (racism, insults, harassment, etc.).
 
-✨ Features
-Real-time message monitoring
-Toxicity classification (e.g. racist, insulting intelligence, harassment, etc.)
-Category-based automated responses
-Customizable response behavior per toxicity type
-x-Logging for flagged messages (soon)
-x-manual moderation required (fully automatic mode not yet available)
+## ✨ Features
+- Real-time message monitoring
+- Toxicity classification & category-based responses
+- Fully automatic — no manual moderation needed
 
-🧠 How It Works
-The bot listens to messages in channels it has access to
-Each message is analyzed using a toxicity detection system
-The message is classified into a category (if toxic)
-A tailored response is generated depending on the category
-The bot replies. (soon will warn and log as well)
+## 🧠 How It Works
+1. Bot listens to messages in accessible channels
+2. Message is analyzed and classified
+3. A tailored response is sent automatically
 
-EXTRA PICTURES
-![alt text](image.png)
-![alt text](image-1.png)
+![Preview](image.png)
+![Preview](image-1.png)
 
-⚠️ Disclaimer
+## 🚧 Roadmap
+- Warning & logging system
+- ML-based classifier upgrade
+- Sentiment tracking over time
 
-This bot is designed to assist moderation, not replace human judgment. Server admins should still review flagged behavior when necessary.
+> ⚠️ This bot assists moderation — it doesn't replace human judgment. Currently not available for public use.
 
-🚧 Future Improvements
-Machine learning-based classifier upgrade
-Sentiment tracking over time
 
 The bot is in progress. Not yet useable for public.
